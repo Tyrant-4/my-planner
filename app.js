@@ -30,7 +30,7 @@ function hexToRgb(hex) {
   const m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
   return m ? [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)] : [0, 0, 0];
 }
-function mix(a, b, t) { const pa = hexToRgb(a), pb = hexToRgb(b); return `rgb(${Math.round(pa[0] + (pb[0] - pa[0]) * t)} ${Math.round(pa[1] + (pb[1] - pb[1]) * t)} ${Math.round(pa[2] + (pb[2] - pb[2]) * t)})`; }
+function mix(a, b, t) { const pa = hexToRgb(a), pb = hexToRgb(b); return `rgb(${Math.round(pa[0] + (pb[0] - pa[0]) * t)} ${Math.round(pa[1] + (pb[1] - pa[1]) * t)} ${Math.round(pa[2] + (pb[2] - pa[2]) * t)})`; }
 
 /* ---------- self-drawn icon set (no emoji glyphs, no external assets) ---------- */
 const FONT_STACKS = {
