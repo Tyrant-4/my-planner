@@ -472,7 +472,7 @@ function notesView(root) {
       h('div', { class: 't' }, n.title || t('newNote')), h('div', { class: 'p' }, (n.body || '').slice(0, 60))));
   });
   const newBtn = h('button', { class: 'chip-btn primary', type: 'button', onclick: () => { const n = { id: uid(), title: t('newNote'), body: '' }; S.notes.push(n); save(); go('more', { sub: 'notes', id: n.id }); } }, '＋ ' + t('newNote'));
-  const editor = h('div', {});
+  let editor = h('div', {});
   if (sel) {
     const del = h('button', { class: 'chip-btn', type: 'button', style: 'color:var(--danger)', onclick: () => { S.notes = S.notes.filter((x) => x.id !== sel.id); save(); go('more', { sub: 'notes' }); } }, t('delete'));
     editor = h('div', {},
