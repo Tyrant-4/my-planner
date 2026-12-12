@@ -12,8 +12,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="مخططي">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" href="favicon.png?v=2">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
@@ -284,14 +284,19 @@ label.f{display:block;font-size:12.5px;color:var(--muted);margin:9px 0 4px;font-
   <header id="topbar">
     <div id="brand">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
-        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#e79ab5"/><stop offset="1" stop-color="#b0567d"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f4cddc"/><stop offset="1" stop-color="#9b4269"/>
         </linearGradient></defs>
         <rect x="1" y="1" width="30" height="30" rx="9" fill="url(#lg)"/>
-        <rect x="7" y="8" width="18" height="17" rx="4" fill="#fff"/>
-        <rect x="7" y="8" width="18" height="5" rx="2.5" fill="#fff"/>
-        <circle cx="11" cy="10.5" r="1.1" fill="#b0567d"/><circle cx="16" cy="10.5" r="1.1" fill="#b0567d"/><circle cx="21" cy="10.5" r="1.1" fill="#b0567d"/>
-        <path d="M11.5 17.5l3 3 6-6" fill="none" stroke="#b0567d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <g transform="translate(16,16.4)">
+          <g transform="rotate(0)"><ellipse cx="0" cy="-6.1" rx="3.3" ry="5.4" fill="#fff7fa"/></g>
+          <g transform="rotate(72)"><ellipse cx="0" cy="-6.1" rx="3.3" ry="5.4" fill="#fff7fa"/></g>
+          <g transform="rotate(144)"><ellipse cx="0" cy="-6.1" rx="3.3" ry="5.4" fill="#fff7fa"/></g>
+          <g transform="rotate(216)"><ellipse cx="0" cy="-6.1" rx="3.3" ry="5.4" fill="#fff7fa"/></g>
+          <g transform="rotate(288)"><ellipse cx="0" cy="-6.1" rx="3.3" ry="5.4" fill="#fff7fa"/></g>
+          <circle r="2.5" fill="#e9b44c"/><circle r="1" fill="#fff7fa"/>
+        </g>
+        <path d="M24.6 4.6l.85 2.15 2.15.85-2.15.85-.85 2.15-.85-2.15-2.15-.85 2.15-.85z" fill="#fff4f8"/>
       </svg>
       <span id="brand-name">مخططي</span>
     </div>
