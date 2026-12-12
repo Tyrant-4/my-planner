@@ -98,6 +98,7 @@ const EMOJI_MAP = {
   '🏦': 'bank', '🌠': 'sparkle', '🌟': 'sparkle', '🏆': 'trophy', '🔁': 'repeat', '📊': 'chart',
   '🎨': 'palette', '💡': 'bulb', '📖': 'book', '⚙️': 'sliders', '🧽': 'eraser', '💾': 'save',
   '⬇️': 'download', '⬆️': 'upload', '🗑️': 'trash', '📱': 'phone', 'ℹ️': 'info', '⚠': 'warn',
+  '🏃': 'pulse', '‹': 'chevL', '›': 'chevR', '＋': 'plus',
   '💵x': 'cash'
 };
 const _EMOJI_RE = new RegExp('(' + Object.keys(EMOJI_MAP).filter(k => k !== '💵x').map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
