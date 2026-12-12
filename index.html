@@ -300,6 +300,10 @@ label.f{display:block;font-size:12.5px;color:var(--muted);margin:9px 0 4px;font-
 <script>
 if ('serviceWorker' in navigator && (location.protocol==='https:'||['localhost','127.0.0.1'].includes(location.hostname))) {
   addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+  let swReloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (swReloaded) return; swReloaded = true; location.reload();
+  });
 }
 try{ if(navigator.storage&&navigator.storage.persist){ navigator.storage.persisted().then(p=>{ if(!p) navigator.storage.persist().catch(()=>{}); }); } }catch(e){}
 </script>

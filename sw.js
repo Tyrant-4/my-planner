@@ -1,5 +1,5 @@
 /* My Planner — service worker (offline shell cache) */
-const CACHE = 'myplanner-v2';
+const CACHE = 'myplanner-v3';
 const ASSETS = [
   './',
   './index.html',
