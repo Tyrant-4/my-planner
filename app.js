@@ -328,8 +328,8 @@ function applyTheme() {
   const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.setAttribute('content', m.accent);
   const bt = $('#btn-theme'); if (bt) { bt.innerHTML = ''; bt.append(icon('palette')); }
   $('#btn-lang').textContent = t('langBtn');
-  $('#brand-name').textContent = S.meta.lang === 'ar' ? 'مخطّتي' : 'My Planner';
-  document.title = S.meta.lang === 'ar' ? 'مخطّتي · My Planner' : 'My Planner · مخطّتي';
+  $('#brand-name').textContent = S.meta.lang === 'ar' ? 'مخططي' : 'My Planner';
+  document.title = S.meta.lang === 'ar' ? 'مخططي' : 'My Planner';
 }
 
 /* ---------- toast / modal / sheet ---------- */

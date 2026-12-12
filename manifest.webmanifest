@@ -1,6 +1,6 @@
 {
-  "name": "مخطّتي · My Planner",
-  "short_name": "مخطّتي",
+  "name": "مخططي",
+  "short_name": "مخططي",
   "description": "مخطط حياة شامل: سنوي، شهري، أسبوعي، يومي، متابعات، ومالية — بالعربي والإنجليزي مع التقويم الهجري والميلادي.",
   "id": "my-planner-local",
   "start_url": "./index.html",

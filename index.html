@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>مخطّتي · My Planner</title>
+<title>مخططي</title>
 <meta name="description" content="مخطط حياة شامل — سنوي، شهري، أسبوعي، يومي، متابعات، ومالية">
 <meta name="theme-color" content="#c46b8e">
 <!-- iOS / PWA -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="مخطّتي">
+<meta name="apple-mobile-web-app-title" content="مخططي">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -293,7 +293,7 @@ label.f{display:block;font-size:12.5px;color:var(--muted);margin:9px 0 4px;font-
         <circle cx="11" cy="10.5" r="1.1" fill="#b0567d"/><circle cx="16" cy="10.5" r="1.1" fill="#b0567d"/><circle cx="21" cy="10.5" r="1.1" fill="#b0567d"/>
         <path d="M11.5 17.5l3 3 6-6" fill="none" stroke="#b0567d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span id="brand-name">مخطّتي</span>
+      <span id="brand-name">مخططي</span>
     </div>
     <div id="tb-title"></div>
     <div class="tb-right">
@@ -310,8 +310,8 @@ label.f{display:block;font-size:12.5px;color:var(--muted);margin:9px 0 4px;font-
 <div id="overlay-root"></div>
 <div id="toast" class="toast" hidden></div>
 <input type="file" id="import-file" accept=".json,application/json" hidden>
-<script src="app.js?v=6"></script>
-<script src="views.js?v=6"></script>
+<script src="app.js?v=7"></script>
+<script src="views.js?v=7"></script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol==='https:'||['localhost','127.0.0.1'].includes(location.hostname))) {
   addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
