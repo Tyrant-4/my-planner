@@ -479,7 +479,7 @@ function notesView(root) {
       h('div', { class: 'add-row', style: 'margin-bottom:10px' }, inputField(sel.title, (v) => (sel.title = v), { placeholder: t('name') }), del),
       textareaField(sel.body, (v) => (sel.body = v), { rows: 14, ruled: true }));
   }
-  root.append(h('div', { class: 'grid2', style: 'grid-template-columns:220px 1fr' },
+  root.append(h('div', { class: 'grid2 notes-grid' },
     card(t('notesPages'), '📝', newBtn, listBox),
     card(t('notes'), '📝', editor)));
 }

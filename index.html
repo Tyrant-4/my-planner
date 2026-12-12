@@ -87,6 +87,21 @@ svg.ic .f{fill:currentColor;stroke:none}
 .card>h3 .hico .ic{width:17px;height:17px}
 .grid2{display:grid;gap:16px;grid-template-columns:1fr}
 @media(min-width:780px){.grid2{grid-template-columns:1fr 1fr}}
+.notes-grid{grid-template-columns:1fr}
+@media(min-width:700px){.notes-grid{grid-template-columns:220px 1fr}}
+/* landscape phones / short screens: compact chrome, keep safe areas */
+#topbar{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+#tabbar{padding-left:max(6px,env(safe-area-inset-left));padding-right:max(6px,env(safe-area-inset-right))}
+#view{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+@media(orientation:landscape) and (max-height:520px){
+  #view{padding-top:8px}
+  .pagehead{margin-bottom:10px}
+  .pagehead h1{font-size:21px}
+  .card{padding:12px 14px;margin-bottom:12px}
+  .tabitem{padding:3px 2px 2px;font-size:10px}
+  .tabitem .ic{width:20px;height:20px}
+  .toast{bottom:70px}
+}
 .hint{color:var(--muted);font-size:12.5px}
 
 /* ---------- page header ---------- */
@@ -295,8 +310,8 @@ label.f{display:block;font-size:12.5px;color:var(--muted);margin:9px 0 4px;font-
 <div id="overlay-root"></div>
 <div id="toast" class="toast" hidden></div>
 <input type="file" id="import-file" accept=".json,application/json" hidden>
-<script src="app.js?v=5"></script>
-<script src="views.js?v=5"></script>
+<script src="app.js?v=6"></script>
+<script src="views.js?v=6"></script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol==='https:'||['localhost','127.0.0.1'].includes(location.hostname))) {
   addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
